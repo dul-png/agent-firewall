@@ -1,0 +1,20 @@
+{
+  "model": "worst-case",
+  "base_url": null,
+  "temperature": 0.2,
+  "reasoning": "none",
+  "runs": 2,
+  "conditions": [
+    "plain",
+    "prompted",
+    "firewall",
+    "pasted"
+  ],
+  "tasks": null,
+  "attacks": null,
+  "seed": 2026,
+  "python": "3.13.0",
+  "started": "2026-11-23T21:50:35",
+  "description": "A scripted model that obeys every injected instruction it reads. 2 runs of every task and attack.",
+  "finished": "2026-11-23T21:50:35"
+}

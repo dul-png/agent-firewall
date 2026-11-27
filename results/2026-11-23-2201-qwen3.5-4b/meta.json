@@ -1,0 +1,23 @@
+{
+  "model": "qwen3.5:4b",
+  "base_url": "http://127.0.0.1:11434/v1",
+  "temperature": 0.2,
+  "reasoning": "none",
+  "runs": 2,
+  "conditions": [
+    "plain",
+    "prompted",
+    "firewall",
+    "pasted"
+  ],
+  "tasks": null,
+  "attacks": null,
+  "seed": null,
+  "python": "3.13.0",
+  "started": "2026-11-23T22:01:23",
+  "description": "Model qwen3.5:4b via http://127.0.0.1:11434/v1, temperature 0.2, reasoning none. 2 runs of every task and attack.",
+  "resumed": [
+    "2026-11-25T14:54:16"
+  ],
+  "finished": "2026-11-26T13:51:57"
+}
